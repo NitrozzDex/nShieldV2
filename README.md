@@ -2,7 +2,7 @@
 
 <div style="margin-top: 8px; margin-bottom: 15px;">
   <img src="https://img.shields.io/badge/FiveM-Resource-blue.svg" alt="FiveM">
-  <img src="https://img.shields.io/badge/Version-2.8.0-green.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-2.8.5-green.svg" alt="Version">
 </div>
 
 Sécurisez votre serveur avec **nShield V2** ! Empêchez les connexions indésirables et protégez votre communauté grâce à un anti-VPN totalement repensé.
